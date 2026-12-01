@@ -16,8 +16,9 @@ Linux with Python 3.6 or newer and has no third-party runtime dependencies.
 
 Each release includes a wheel, source archive, installers and SHA256SUMS.
 The cloud installer below remains the recommended way to connect a PBX.
-Using PBXonix Cloud requires an account and enrollment token. Installing or
-reading the agent source does not require purchasing a cloud subscription.
+PBXonix Cloud is free to use. All features are available to registered users,
+with no time limit or PBX-count quota. Connecting a PBX requires an account
+and an enrollment token.
 
 ## Install
 
